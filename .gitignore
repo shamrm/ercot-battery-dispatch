@@ -1,0 +1,21 @@
+# raw data and database (too large for GitHub; see README for download instructions)
+data/raw/
+data/db/
+data/processed/
+
+# generated outputs (reproduced by running notebooks)
+outputs/figures/
+outputs/reports/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# jupyter
+.ipynb_checkpoints/
+
+# environment
+.env
+*.env
