@@ -1,6 +1,6 @@
 # ERCOT Battery Storage Dispatch Optimization
 
-An end-to-end analytics project modeling how a grid-scale battery should optimally charge and discharge in the ERCOT wholesale electricity market. Built as a portfolio project targeting energy storage and market analytics roles.
+An end-to-end analytics project modeling how a grid-scale battery should optimally charge and discharge in the ERCOT wholesale electricity market. 
 
 ---
 
