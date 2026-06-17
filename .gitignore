@@ -5,7 +5,9 @@ data/processed/
 
 # generated outputs (reproduced by running notebooks)
 outputs/figures/
-outputs/reports/
+
+# interview prep (unrelated to this project)
+interview prep/
 
 # python
 __pycache__/
